@@ -1,3 +1,5 @@
+
+
 # **Typora Nord Theme**
 
 ## The prettiest color theme has been ported for Typora!
@@ -8,7 +10,7 @@
             <th style="text-align:center; color: #ECEFF4"><span>People </span> <u style="font-size:18pt;">LOVE</u><span> the Typora Nord Theme</span></th>
             <th style="text-align:center;"><a href="https://paypal.me/christosbouronikos"><span>Help Support
                         Development</span></a><span> - </span><a
-                    href="https://paypal.me/christosbouronikos"><span>Donate now</span></a></th>
+                    href="https://www.buymeacoffee.com/chrisbouronikos"><span>Buy Me a Coffee</span></a></th>
         </tr>
     </thead>
     <tbody>
