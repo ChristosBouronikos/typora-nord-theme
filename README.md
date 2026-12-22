@@ -1,59 +1,57 @@
-# **Typora Nord Theme**
+![Nord for Typora](assets/nord-typora.svg)
 
-## The prettiest color theme has been ported for Typora!
+**Nord for Typora** is a dark Markdown theme built around the [Nord palette](https://www.nordtheme.com/). It pairs Rubik for prose with Fira Code for code blocks. Both fonts come with the theme.
 
-<table> 
-    <thead>
-        <tr style="background: #2E3440; color:#ECEFF4; font-size: 14pt">
-            <th style="text-align:center; color: #ECEFF4"><span>People </span> <u style="font-size:18pt;">LOVE</u><span> the Typora Nord Theme</span></th>
-            <th style="text-align:center;"><a href="https://paypal.me/christosbouronikos"><span>Help Support
-                        Development</span></a><span> - </span><a
-                    href="https://paypal.me/christosbouronikos"><span>Donate now</span></a></th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr style="background: #3B4252; color:#ECEFF4; font-size: 12pt">
-            <td> <img style="display: block; margin-left: auto; margin-right: auto;" src="https://img.shields.io/github/downloads/ChristosBouronikos/typora-nord-theme/total?color=%23BF616A&style=for-the-badge">
-            </td>
-            <td style="text-align: center; vertical-align: middle;">
-<a style="color: #5E81AC; padding: 15px 25px; text-align: center; text-decoration: none; display: inline-block;" href="https://paypal.me/christosbouronikos" target="_blank"> <img src="https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-200px.png" alt="Paypal" ></a></td>
-        </tr>
-    </tbody>
-</table>
+<p align="center">
+  <strong><a href="https://github.com/ChristosBouronikos/typora-nord-theme/releases/download/v1.2/TyporaNordTheme-by-ChristosBouronikos.zip">Download Nord v1.2 (ZIP)</a></strong> · <a href="#install-in-typora">Install</a> · <a href="https://theme.typora.io/theme/Nord/">Typora gallery</a>
+</p>
 
+![Typora with Nord applied. Inline code and numbered code blocks sit on a dark blue-gray page, with muted purple, cyan and gold syntax highlighting.](media/nord4.png)
 
-Based on the [Nord color palette](https://www.nordtheme.com/), Nord for Typora provides a clean and beautiful User Interface for your Markdown needs.
+<details>
+<summary><strong>See headings, blockquotes, lists, links and footnotes</strong></summary>
 
-### How to install this theme:
+![The document outline mirrors six heading levels. Thin rules separate the larger headings.](media/nord1.png)
 
-- Open the themes folder (as explained under [the theme installation instructions](https://theme.typora.io/doc/Install-Theme/)) and move `nord.css` as well as the `nord` folder into it (the latter includes the 'missing' WOFF2 fonts). You can ignore all other files and folders.
+![Bold and italic text above nested quotes with a pale vertical line for each level.](media/nord2.png)
 
-## Screenshots
+![Nested bullet points and numbered lists with inline Markdown examples.](media/nord3.png)
 
-![heading](/media/nord1.png)
+![Blue underlined links, superscripts, subscripts and a yellow text highlight.](media/nord5.png)
 
-![blockquote](/media/nord2.png)
+![Superscript footnote references and a multi-paragraph footnote definition.](media/nord6.png)
 
-![lists](/media/nord3.png)
+</details>
 
-![code](/media/nord4.png)
+## Install in Typora
 
-![links](/media/nord5.png)
+1. Unzip the download and open `typora-nord-theme-master`.
+2. In Typora, go to **Preferences → Appearance → Open Theme Folder**.
+3. Copy **`nord.css`** and the entire **`nord`** folder into the folder Typora opened. Keep them side by side.
+4. Restart Typora and choose **Themes → Nord**.
 
-![footnotes](/media/nord6.png)
+```text
+themes/
+├── nord.css
+└── nord/
+    ├── FiraCode-VF.woff2
+    ├── Rubik-VF.woff2
+    ├── SourceCodeVariable-Italic.woff2
+    └── SourceCodeVariable-Roman.woff2
+```
 
+**Nord missing from the menu?** Check that `nord.css` sits directly inside `themes/`. If the fonts look wrong, check that all four files are inside `themes/nord/`.
 
-### If you encounter a problem
+[Typora’s installation guide](https://theme.typora.io/doc/Install-Theme/) · [Report an issue](https://github.com/ChristosBouronikos/typora-nord-theme/issues/new) · [License](LICENSE)
 
-If you encounter any problems, or if you have suggestions, please open a [new issue](https://github.com/ChristosBouronikos/typora-nord-theme/issues/new).  
+## Credits
 
-> This theme has been tested on **Windows 10** and **macOS Big Sur**. 
->
-> If you have any problems on other platforms please let me know.
+[Christos Bouronikos](https://github.com/ChristosBouronikos) created the Typora port. [Gwyneth Llewelyn](https://github.com/GwynethLlewelyn) simplified the font setup, reorganized the theme files and refined the CSS.
 
+---
 
-### Brought to you by:
-
-[ChristosBouronikos](https://github.com/ChristosBouronikos) the Original creator of the Typora Nord Theme.
-
-[GwynethLlewelyn](https://github.com/GwynethLlewelyn) has helped a lot to streamline the fonts, clean up the folder and file structure and other small CSS changes.
+<p align="center">
+  <a href="mailto:cbouronikos@uth.gr"><img src="assets/email.svg" width="4%" height="20" align="absmiddle" alt="">&#8239;Email</a>&nbsp;
+  <a href="https://www.linkedin.com/in/christosbouronikos"><img src="assets/linkedin.svg" width="4%" height="18" align="absmiddle" alt="">&#8239;LinkedIn</a>&nbsp;
+  <a href="https://paypal.me/christosbouronikos"><img src="assets/paypal.svg" width="4%" height="20" align="absmiddle" alt="">&#8239;Support&#8239;my&#8239;work</a>
+</p>
